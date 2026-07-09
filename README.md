@@ -2,7 +2,7 @@
 
 Welcome to the source code of my personal portfolio website! This repository contains the front-end code (HTML/CSS) used to build my digital resume and showcase my software engineering projects.
 
-🔗 **[View My Live Portfolio Here](#)** *(Note: Replace the # with your GitHub Pages link when deployed)*
+🔗 **[View My Live Portfolio Here](https://aiman20-eng.github.io/aiman-personal-website/)**
 
 ## 🎯 Purpose
 The goal of this website is to provide a central hub for my professional identity, detailing my skills in mobile development (Flutter), web development, and my academic progress as an IT Engineering student at Taiz University.
